@@ -24,7 +24,15 @@ The journal puts the workout name first. The calendar keeps the selected date an
 
 Manrope is the app typeface. The default dark theme uses coral `#FF7554` for actions and selected states, cream `#FAF7F3` for primary text and charcoal `#19181C` for panels over `#0C0B0E`. The interface also supports a light theme.
 
+## White-label preview
+
+![EvolRep and Atlas Fit showing the same workout](EvolRep-vs-AtlasFit.png)
+
+Atlas Fit is a fictional brand used to test how one codebase supports two identities. Compare the logos, colors and coach labels above. The exercise, set structure and navigation remain the same.
+
 ## Engineering
+
+[How offline edits are reconciled](SYNC.md) covers a set edited on two devices and explains when a conflict requires a choice.
 
 React Native 0.81.5 and React 19.1 render the interface. Expo SDK 54 provides platform services. TypeScript models plans, sessions and sets. The offline build can record and review workouts without an account.
 
@@ -75,6 +83,8 @@ The browser scenario starts a workout, records a set, finishes the session and r
 
 The beta.1 baseline had 117 tests. Beta.2 expanded the suite to 121 and introduced paginated trainee search and period summaries. The next milestones are professional review of exercise content, rights clearance for exercise media and testing against an isolated staging service.
 
+The private 4.7 snapshot later passed 142 Node tests in a local run. This check covers application logic and does not establish device or store readiness.
+
 ## Source evaluation
 
 EvolRep is a **pre-release product**. The full source, installers, private backend configuration and exercise media are excluded from this showcase. The offline demo does not process payments or provide a live coaching service.
@@ -86,3 +96,4 @@ Teams interested in a source acquisition or a custom edition can request a priva
 ## Creator
 
 [Tauan Barbosa](https://github.com/tauanbdev) brings graphic design, branding and motion design to software development. EvolRep connects those disciplines through a consistent visual language for training, navigation and progress tracking.
+
